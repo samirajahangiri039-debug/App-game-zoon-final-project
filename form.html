@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-image: url('download\ \(1\).webp');
+            background-size: cover;
+        }
+        div{
+            margin-bottom:10px ;
+        }
+        label{
+            display: block;
+        }
+        .Game{
+            display: inline;
+        }
+        main{
+            background-color: rgba(161, 130, 190, 0.7);
+            padding: 20px;
+            width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        header{
+            text-align: center;
+            color: white;
+        }
+        .Games{
+            width: 100%;
+            height: 25px;
+        }
+        textarea{
+            width: 100%;
+            height: 50px;
+        }
+        .submit-game{
+            border: none;
+            background-color: blueviolet;
+            border-radius: 7px;
+            padding: 10px 25px;
+            color: white;
+            font-size: 16px;
+            display: block;
+            margin: 0 auto; 
+            cursor: pointer
+        }
+        .submit-game:hover{
+            background-color: rgb(169, 153, 185);
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <h1>GameZone🎮</h1>
+        <P>First complete this form!</P>
+    </header>
+    <main>
+        <form action="download.html" method="GET">
+
+            <div>                
+                <label for="name">Name:</label>                   
+                <input type="text" placeholder="your name" name="name" id="name" class="Games" required  minlength="3"/>                
+            </div>
+
+            <div>
+                <label for="email">Email:</label>                
+                <input type="email" placeholder="your email" name="email" id="email" class="Games"/>                    
+            </div>
+
+            <div>                
+                <label>Choose!</label>
+                    
+                <input type="radio" name="radio" id="online" value="online">
+                <label class="Game" for="online">Online</label>
+                <input type="radio" name="radio" id="offline" value="offline">
+                <label class="Game" for="offline">Offline</label>                    
+            </div>
+            
+            <div>                
+                <label>Any other comments?</label>                    
+                <textarea id="comments"></textarea>                    
+            </div>
+
+            <button class="submit-game" type="submit">Submit</button>
+        </form>
+    </main>
+</body>
+</html>

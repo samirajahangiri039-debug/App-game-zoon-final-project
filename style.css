@@ -1,0 +1,69 @@
+body{
+    font-family: sans-serif;
+    direction: ltr;
+    margin: 0;    
+    background-image: url('download\ \(1\).webp');
+    background-size: cover;
+}
+header{
+    background: gray;
+    color: #222;
+    padding: 15px;
+    text-align: center;
+        
+}
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: #00ffcc;   
+}
+.intro{
+    padding: 20px;
+    text-align: center;
+    color: white;
+    font-family: "Mountains of Christmas", serif;
+}
+.games{
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+    font-family: "Mountains of Christmas", serif;
+}
+.games-card {
+    background: white;
+    padding: 10px;
+    width: 200px;
+    text-align: center;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.games-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+.games-card img{
+    width: 100%;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.games-card:hover img{
+    opacity: 0.5;
+}
+.download-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background-color: #00ccff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.download-btn:hover{
+    background-color: #0099cc;
+}
+
